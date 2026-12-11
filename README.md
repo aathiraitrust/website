@@ -1,5 +1,5 @@
-# github-pages-demo
-Repository to learn and explore website using Github Pages
+# Aathirai Trust Website
+Repository to create website for Aathirai Trust
 
 ## Tools Required
 * NodeJs latest: `node --version`

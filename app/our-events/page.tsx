@@ -17,9 +17,9 @@ export default function Page() {
             </thead>
             <tbody>
               <tr>
-                <td>15-Sep-2026</td>
+                <td>12-Dec-2026</td>
                 <td>Livineish Rao B</td>
-                <td>Sponsoring <strong>&#8377;35,000/-</strong> towards 3 wheeler modified accesibility bike for a child suffering from <strong>Cerebral Palsy and Intellectual Disability</strong></td>
+                <td>Raising fund towards 2 wheeler bike for a family with a child who is suffering from <strong>Cerebral Palsy and Intellectual Disability</strong></td>
               </tr>
             </tbody>
           </table>
@@ -37,6 +37,11 @@ export default function Page() {
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td>07-Dec-2026</td>
+                <td>Atchaya D (Standard XII), Sanjay D (Standard VIII), Sathya Matriculation Higher Secondary School, Purasaiwalkam, Chennai - 600 007</td>
+                <td>Paid third term fee &#8377;17,500/-</td>
+              </tr>
               <tr>
                 <td>07-Sep-2026</td>
                 <td>Pavithra D S, B. Tech (Agriculture), Mangayarkarasi College of Engineering, Madurai - 652 402</td>
